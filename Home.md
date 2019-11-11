@@ -1,4 +1,4 @@
-Welcome to the Saeid-Samadi wiki!
+Welcome to the SaSa wiki!
 
 Here Are some useful Pages to visit before getting into the controllers:
 
